@@ -1,19 +1,22 @@
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
-import Hero from "./components/Hero";
-import Navbar from "./components/Navbar";
-import ProductList from "./components/ProductList";
-import Teams from "./components/Teams";
+import { Route, Routes } from "react-router";
+import HomePage from "./pages/HomePage";
+import BookPages from "./pages/BookPages";
+import TeamPage from "./pages/TeamPage";
+import ContactPage from "./pages/ContactPage";
+import LoginPage from "./pages/auth/LoginPage";
+import RegisterPage from "./pages/auth/RegisterPage";
 
 function App() {
   return (
     <>
-      <Navbar />
-      <Hero />
-      <ProductList />
-      <Teams />
-      <Contact />
-      <Footer />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/books" element={<BookPages />} />
+        <Route path="/teams" element={<TeamPage />} />
+        <Route path="/contact" element={<ContactPage />} />
+        <Route path="/login" element={<LoginPage />} />
+        <Route path="/register" element={<RegisterPage />} />
+      </Routes>
     </>
   );
 }

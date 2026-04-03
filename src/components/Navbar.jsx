@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 const Navbar = () => {
   return (
     <div>
@@ -8,39 +10,39 @@ const Navbar = () => {
               href="/"
               className="d-inline-flex align-items-center link-body-emphasis text-decoration-none "
             >
-              <i className="fa-solid fa-book fa-2xl text-primarye"></i>
+              <i className="fa-solid fa-book fa-2xl text-primary"></i>
               <span className="ms-2 fs-5">Book Sales</span>
             </a>
           </div>
           <ul className="nav col-12 col-md-auto mb-2 justify-content-center mb-md-0">
             <li>
-              <a href="#" className="nav-link px-2 ">
+              <Link to="/" className="nav-link px-2 ">
                 Home
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#" className="nav-link px-2">
+              <Link to="/books" className="nav-link px-2">
                 Books
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#" className="nav-link px-2">
+              <Link to="/teams  " className="nav-link px-2">
                 Teams
-              </a>
+              </Link>
             </li>
             <li>
-              <a href="#" className="nav-link px-2">
+              <Link to="/contact" className="nav-link px-2">
                 Contact
-              </a>
+              </Link>
             </li>
           </ul>
           <div className="col-md-3 text-end">
-            <button type="button" className="btn btn-outline-primary me-2">
+            <Link to="/login" className="btn btn-outline-primary me-2">
               Login
-            </button>
-            <button type="button" className="btn btn-primary">
+            </Link>
+            <Link to="/register" className="btn btn-primary">
               Register
-            </button>
+            </Link>
           </div>
         </header>
       </div>

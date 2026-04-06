@@ -33,7 +33,7 @@ const Hero = () => {
         <div className="col-lg-4 offset-lg-1 p-0 overflow-hidden shadow-lg d-flex justify-content-start align-items-center ">
           <img
             className="rounded"
-            src="https://picsum.photos/720/480"
+            src="https://plus.unsplash.com/premium_photo-1664006988924-16f386bcd40e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8Ym9va3xlbnwwfHwwfHx8MA%3D%3D"
             alt=""
             width=""
           />

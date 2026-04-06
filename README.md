@@ -4,15 +4,11 @@
 
 ### Homepage
 
-![Homepage Preview](./public/hasil.png)
+![Homepage Preview](./public/home.png)
 
-### Team Section
+### Books page
 
-![Team Section](./public/teams.png)
-
-### Contact Section
-
-![Contact Section](./public/contact.png)
+![Books page](./public/book-page.png)
 
 ## 🚀 Quick Start
 
